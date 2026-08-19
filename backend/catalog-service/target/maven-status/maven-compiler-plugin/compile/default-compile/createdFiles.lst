@@ -1,0 +1,15 @@
+com/ebookstore/catalog/dto/BookRequest.class
+com/ebookstore/catalog/dto/BookResponse.class
+com/ebookstore/catalog/config/DataSeeder.class
+com/ebookstore/catalog/CatalogServiceApplication.class
+com/ebookstore/catalog/entity/Book$BookBuilder.class
+com/ebookstore/catalog/entity/Brand.class
+com/ebookstore/catalog/service/CatalogService.class
+com/ebookstore/catalog/entity/Brand$BrandBuilder.class
+com/ebookstore/catalog/repository/CategoryRepository.class
+com/ebookstore/catalog/repository/BookRepository.class
+com/ebookstore/catalog/entity/Category$CategoryBuilder.class
+com/ebookstore/catalog/controller/CatalogController.class
+com/ebookstore/catalog/repository/BrandRepository.class
+com/ebookstore/catalog/entity/Category.class
+com/ebookstore/catalog/entity/Book.class

@@ -1,0 +1,65 @@
+/*
+ * IBM Carbon Design System — g100 (dark) theme
+ * This single file brings in ALL Carbon CSS custom properties,
+ * reset, grid, type scale, spacing, motion and every component style.
+ *
+ * Minimum-token approach: one @use block, g100 dark theme.
+ */
+
+/* 1. Set the active theme to g100 (dark) BEFORE importing the bundle */
+@use '@carbon/styles/scss/themes' as t;
+@use '@carbon/styles/scss/theme' with ($theme: t.$g100);
+
+/* 2. Pull in everything else from the Carbon bundle */
+@use '@carbon/styles/scss/reset';
+@use '@carbon/styles/scss/grid';
+@use '@carbon/styles/scss/components';
+@use '@carbon/styles/scss/utilities';
+
+/* 3. App-level overrides — keep minimal */
+body {
+  background-color: var(--cds-background);
+  color: var(--cds-text-primary);
+}
+
+/* Carbon's Header is 3rem (48 px) tall */
+.catalogue-layout {
+  display: flex;
+  min-height: calc(100vh - 3rem);
+}
+
+/* Sidebar width matches Carbon's SideNav */
+.catalogue-sidebar {
+  width: 16rem;
+  flex-shrink: 0;
+  border-right: 1px solid var(--cds-border-subtle-01);
+  overflow-y: auto;
+  background: var(--cds-layer-01);
+}
+
+.catalogue-main {
+  flex: 1;
+  min-width: 0;
+  padding: var(--cds-spacing-05) var(--cds-spacing-06);
+  overflow-y: auto;
+}
+
+/* Cover placeholder tiles */
+.book-cover {
+  width: 72px;
+  height: 100px;
+  border-radius: 2px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Section heading left accent */
+.section-heading {
+  padding-left: var(--cds-spacing-03);
+  border-left: 3px solid var(--cds-interactive);
+  margin-bottom: var(--cds-spacing-05);
+  color: var(--cds-text-primary);
+}

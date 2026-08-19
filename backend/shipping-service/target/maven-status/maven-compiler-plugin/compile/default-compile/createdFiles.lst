@@ -1,0 +1,9 @@
+com/ebookstore/shipping/dto/CreateShipmentRequest.class
+com/ebookstore/shipping/dto/ShipmentResponse.class
+com/ebookstore/shipping/entity/Shipment.class
+com/ebookstore/shipping/entity/Shipment$ShipmentBuilder.class
+com/ebookstore/shipping/service/ShippingService.class
+com/ebookstore/shipping/ShippingServiceApplication.class
+com/ebookstore/shipping/controller/ShippingController.class
+com/ebookstore/shipping/entity/ShipmentStatus.class
+com/ebookstore/shipping/repository/ShipmentRepository.class

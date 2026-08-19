@@ -1,0 +1,17 @@
+com/ebookstore/store/repository/StoreCatalogRepository.class
+com/ebookstore/store/entity/Store.class
+com/ebookstore/store/entity/PolicyType.class
+com/ebookstore/store/entity/StorePolicy$StorePolicyBuilder.class
+com/ebookstore/store/service/StoreService.class
+com/ebookstore/store/dto/StoreResponse.class
+com/ebookstore/store/entity/StoreCatalog$StoreCatalogBuilder.class
+com/ebookstore/store/dto/StorePolicyRequest.class
+com/ebookstore/store/repository/StorePolicyRepository.class
+com/ebookstore/store/repository/StoreRepository.class
+com/ebookstore/store/dto/StoreRequest.class
+com/ebookstore/store/entity/Store$StoreBuilder.class
+com/ebookstore/store/entity/StoreStatus.class
+com/ebookstore/store/StoreServiceApplication.class
+com/ebookstore/store/entity/StoreCatalog.class
+com/ebookstore/store/entity/StorePolicy.class
+com/ebookstore/store/controller/StoreController.class

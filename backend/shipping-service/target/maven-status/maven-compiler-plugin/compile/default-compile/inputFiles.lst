@@ -1,0 +1,8 @@
+/Users/pravinvegare/Documents/capstone-project/backend/shipping-service/src/main/java/com/ebookstore/shipping/controller/ShippingController.java
+/Users/pravinvegare/Documents/capstone-project/backend/shipping-service/src/main/java/com/ebookstore/shipping/entity/Shipment.java
+/Users/pravinvegare/Documents/capstone-project/backend/shipping-service/src/main/java/com/ebookstore/shipping/dto/ShipmentResponse.java
+/Users/pravinvegare/Documents/capstone-project/backend/shipping-service/src/main/java/com/ebookstore/shipping/dto/CreateShipmentRequest.java
+/Users/pravinvegare/Documents/capstone-project/backend/shipping-service/src/main/java/com/ebookstore/shipping/ShippingServiceApplication.java
+/Users/pravinvegare/Documents/capstone-project/backend/shipping-service/src/main/java/com/ebookstore/shipping/service/ShippingService.java
+/Users/pravinvegare/Documents/capstone-project/backend/shipping-service/src/main/java/com/ebookstore/shipping/repository/ShipmentRepository.java
+/Users/pravinvegare/Documents/capstone-project/backend/shipping-service/src/main/java/com/ebookstore/shipping/entity/ShipmentStatus.java

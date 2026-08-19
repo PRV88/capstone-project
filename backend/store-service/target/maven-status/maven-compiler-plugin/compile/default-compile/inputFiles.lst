@@ -1,0 +1,14 @@
+/Users/pravinvegare/Documents/capstone-project/backend/store-service/src/main/java/com/ebookstore/store/repository/StorePolicyRepository.java
+/Users/pravinvegare/Documents/capstone-project/backend/store-service/src/main/java/com/ebookstore/store/entity/StoreStatus.java
+/Users/pravinvegare/Documents/capstone-project/backend/store-service/src/main/java/com/ebookstore/store/entity/Store.java
+/Users/pravinvegare/Documents/capstone-project/backend/store-service/src/main/java/com/ebookstore/store/service/StoreService.java
+/Users/pravinvegare/Documents/capstone-project/backend/store-service/src/main/java/com/ebookstore/store/StoreServiceApplication.java
+/Users/pravinvegare/Documents/capstone-project/backend/store-service/src/main/java/com/ebookstore/store/dto/StoreRequest.java
+/Users/pravinvegare/Documents/capstone-project/backend/store-service/src/main/java/com/ebookstore/store/repository/StoreCatalogRepository.java
+/Users/pravinvegare/Documents/capstone-project/backend/store-service/src/main/java/com/ebookstore/store/entity/StorePolicy.java
+/Users/pravinvegare/Documents/capstone-project/backend/store-service/src/main/java/com/ebookstore/store/entity/StoreCatalog.java
+/Users/pravinvegare/Documents/capstone-project/backend/store-service/src/main/java/com/ebookstore/store/entity/PolicyType.java
+/Users/pravinvegare/Documents/capstone-project/backend/store-service/src/main/java/com/ebookstore/store/dto/StorePolicyRequest.java
+/Users/pravinvegare/Documents/capstone-project/backend/store-service/src/main/java/com/ebookstore/store/dto/StoreResponse.java
+/Users/pravinvegare/Documents/capstone-project/backend/store-service/src/main/java/com/ebookstore/store/controller/StoreController.java
+/Users/pravinvegare/Documents/capstone-project/backend/store-service/src/main/java/com/ebookstore/store/repository/StoreRepository.java

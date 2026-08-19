@@ -1,0 +1,16 @@
+/Users/pravinvegare/Documents/capstone-project/backend/user-service/src/main/java/com/ebookstore/user/security/UserDetailsServiceImpl.java
+/Users/pravinvegare/Documents/capstone-project/backend/user-service/src/main/java/com/ebookstore/user/service/UserService.java
+/Users/pravinvegare/Documents/capstone-project/backend/user-service/src/main/java/com/ebookstore/user/dto/UserResponse.java
+/Users/pravinvegare/Documents/capstone-project/backend/user-service/src/main/java/com/ebookstore/user/exception/GlobalExceptionHandler.java
+/Users/pravinvegare/Documents/capstone-project/backend/user-service/src/main/java/com/ebookstore/user/repository/UserRepository.java
+/Users/pravinvegare/Documents/capstone-project/backend/user-service/src/main/java/com/ebookstore/user/dto/LoginRequest.java
+/Users/pravinvegare/Documents/capstone-project/backend/user-service/src/main/java/com/ebookstore/user/UserServiceApplication.java
+/Users/pravinvegare/Documents/capstone-project/backend/user-service/src/main/java/com/ebookstore/user/dto/AuthResponse.java
+/Users/pravinvegare/Documents/capstone-project/backend/user-service/src/main/java/com/ebookstore/user/config/SecurityConfig.java
+/Users/pravinvegare/Documents/capstone-project/backend/user-service/src/main/java/com/ebookstore/user/entity/UserType.java
+/Users/pravinvegare/Documents/capstone-project/backend/user-service/src/main/java/com/ebookstore/user/entity/User.java
+/Users/pravinvegare/Documents/capstone-project/backend/user-service/src/main/java/com/ebookstore/user/security/JwtAuthenticationFilter.java
+/Users/pravinvegare/Documents/capstone-project/backend/user-service/src/main/java/com/ebookstore/user/dto/RegisterRequest.java
+/Users/pravinvegare/Documents/capstone-project/backend/user-service/src/main/java/com/ebookstore/user/security/JwtTokenProvider.java
+/Users/pravinvegare/Documents/capstone-project/backend/user-service/src/main/java/com/ebookstore/user/entity/Role.java
+/Users/pravinvegare/Documents/capstone-project/backend/user-service/src/main/java/com/ebookstore/user/controller/UserController.java

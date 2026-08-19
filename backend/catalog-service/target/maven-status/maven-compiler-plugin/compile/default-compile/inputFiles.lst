@@ -1,0 +1,12 @@
+/Users/pravinvegare/Documents/capstone-project/backend/catalog-service/src/main/java/com/ebookstore/catalog/dto/BookResponse.java
+/Users/pravinvegare/Documents/capstone-project/backend/catalog-service/src/main/java/com/ebookstore/catalog/entity/Book.java
+/Users/pravinvegare/Documents/capstone-project/backend/catalog-service/src/main/java/com/ebookstore/catalog/entity/Brand.java
+/Users/pravinvegare/Documents/capstone-project/backend/catalog-service/src/main/java/com/ebookstore/catalog/entity/Category.java
+/Users/pravinvegare/Documents/capstone-project/backend/catalog-service/src/main/java/com/ebookstore/catalog/repository/BookRepository.java
+/Users/pravinvegare/Documents/capstone-project/backend/catalog-service/src/main/java/com/ebookstore/catalog/CatalogServiceApplication.java
+/Users/pravinvegare/Documents/capstone-project/backend/catalog-service/src/main/java/com/ebookstore/catalog/config/DataSeeder.java
+/Users/pravinvegare/Documents/capstone-project/backend/catalog-service/src/main/java/com/ebookstore/catalog/controller/CatalogController.java
+/Users/pravinvegare/Documents/capstone-project/backend/catalog-service/src/main/java/com/ebookstore/catalog/repository/BrandRepository.java
+/Users/pravinvegare/Documents/capstone-project/backend/catalog-service/src/main/java/com/ebookstore/catalog/service/CatalogService.java
+/Users/pravinvegare/Documents/capstone-project/backend/catalog-service/src/main/java/com/ebookstore/catalog/dto/BookRequest.java
+/Users/pravinvegare/Documents/capstone-project/backend/catalog-service/src/main/java/com/ebookstore/catalog/repository/CategoryRepository.java
